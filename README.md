@@ -1,0 +1,71 @@
+# Hi, I'm Howie 👋
+
+🎯 **Director of Software R&D @ CYGIA** (Changyuan Group, SHA: 600525)
+🔧 **AI Agent & MCP Developer** — bridging industrial hardware with LLMs
+📍 Zhuhai, China · UTC+8
+
+---
+
+## 🚀 What I Do
+
+Most AI developers build **demos**. I build **production systems** that run 24/7 — where reliability is non-negotiable.
+
+### 🤖 AI Agent Systems
+Production-grade multi-agent pipelines using **LangChain, Claude, GPT-4**.
+Recently shipped a system processing **5,000+ orders/day** across **10 stores** on
+Amazon and SHEIN — **3x efficiency improvement**, 12+ months stable uptime.
+
+### 🔌 MCP (Model Context Protocol) Development
+One of the few developers with **real MCP production experience**, including
+integration with industrial hardware. Author of [`battery-mcp-server`](https://github.com/hongweiduan/battery-mcp-server)
+(open source, in development).
+
+### 🏭 Industrial × AI Integration
+Bridging LLM-based agents with manufacturing equipment, IoT devices, and
+battery testing systems. **10+ years** of industrial-grade engineering.
+
+---
+
+## 🛠️ Currently Building
+
+- 🔋 **[`battery-mcp-server`](https://github.com/hongweiduan/battery-mcp-server)**
+  — Open source MCP server for AI agents to operate battery testing labs
+- 🛒 **Cross-Border E-commerce AI** — Private deployment · 10 stores · 5K+ orders/day
+- ⚙️ **Industrial MCP for Manufacturing** — Connecting AI agents to factory equipment
+
+---
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-Expert-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-Expert-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Protocol-black?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-Expert-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Expert-336791?style=flat-square&logo=postgresql&logoColor=white)
+![asyncio](https://img.shields.io/badge/asyncio-Concurrent-3776AB?style=flat-square&logo=python&logoColor=white)
+![Industrial IoT](https://img.shields.io/badge/Industrial_IoT-Hardware-FF6F00?style=flat-square)
+
+---
+
+## 🎓 Background
+
+- 🎓 **B.Eng. Microelectronics** — Xidian University
+  (National Demonstrative Microelectronics College)
+- 💼 **Director of Software R&D** — CYGIA (Changyuan Group subsidiary)
+  · 1,400+ employees · 800+ R&D engineers
+- 🏭 **10+ years industrial automation experience** — battery testing systems,
+  manufacturing equipment integration, hardware protocol design
+
+---
+
+## 🔗 Connect
+
+- 💼 **Upwork**: _Profile pending review_
+- 📧 Reach me via GitHub issues or Upwork messages
+- 🌐 **Open to**: AI agent projects · MCP server development ·
+  industrial AI integration · cross-border e-commerce automation
+
+---
+
+<sub><i>"Industrial-grade engineering discipline applied to AI agent systems."</i></sub>
