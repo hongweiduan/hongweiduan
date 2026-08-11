@@ -33,11 +33,15 @@ production lines today.
 
 ## 🛠️ Currently Building
 
+- 🏭 **[`qin_he`](https://github.com/hongweiduan/qin_he)** ⭐
+  — Modular industrial automated testing platform. The Chinese alternative to
+  **NI TestStand / LabVIEW**. v2.0 · 670+ unit tests · >90% core coverage.
 - 🔋 **[`battery-mcp-server`](https://github.com/hongweiduan/battery-mcp-server)**
   — Open source MCP server for AI agents to operate battery testing labs
 - 🛒 **Cross-Border E-commerce AI** — Private deployment · 10 stores · 5K+ orders/day
 - ⚙️ **Industrial MCP for Manufacturing** — Connecting AI agents to factory equipment
-- 🏭 **CPK Intelligence Platform** — Proactive quality control for production lines
+- 📊 **[`auto_cpk_skills`](https://github.com/hongweiduan/auto_cpk_skills)**
+  — Proactive CPK intelligence for production lines
 
 ---
 
